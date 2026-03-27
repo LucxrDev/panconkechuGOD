@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Omniverse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="renders/logo_omniverse_png.png" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <header class="navbar">
+    <div class="navbar__logo">
+      <!-- Logo Omniverse — PNG con fondo transparente -->
+      <img src="renders/logo_omniverse_png.png" alt="Omniverse" class="logo-img"/>
+    </div>
+    <nav class="navbar__menu">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#novedades">Novedades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ══════════ CARRUSEL ══════════ -->
+  <section class="carousel-section" id="inicio">
+    <div class="carousel">
+      <div class="carousel__track" id="carouselTrack">
+
+        <div class="carousel__slide">
+          <div class="slide__content">
+            <span class="slide__label">Colección 2025</span>
+            <h2>Los grandes <em>clásicos</em> de la literatura universal</h2>
+            <p>Descubre obras que marcaron la historia del pensamiento humano.</p>
+            <a href="#catalogo" class="btn">Explorar ahora</a>
+          </div>
+          <div class="slide__image" style="background: linear-gradient(135deg,#0a0a1a 0%,#001a2c 50%,#002a3a 100%);">
+            <div class="slide__deco">📚</div>
+          </div>
+        </div>
+
+        <div class="carousel__slide">
+          <div class="slide__content">
+            <span class="slide__label">Destacado del mes</span>
+            <h2>Ficción <em>contemporánea</em> que te hará reflexionar</h2>
+            <p>Nuevas voces que redefinen la narrativa del siglo XXI.</p>
+            <a href="#catalogo" class="btn">Ver selección</a>
+          </div>
+          <div class="slide__image" style="background: linear-gradient(135deg,#0a0a1a 0%,#1a002c 50%,#2a0038 100%);">
+            <div class="slide__deco">✦</div>
+          </div>
+        </div>
+
+        <div class="carousel__slide">
+          <div class="slide__content">
+            <span class="slide__label">Ediciones especiales</span>
+            <h2>Arte y literatura <em>fusionados</em> en una sola obra</h2>
+            <p>Ediciones de coleccionista con ilustraciones originales.</p>
+            <a href="#catalogo" class="btn">Conocer más</a>
+          </div>
+          <div class="slide__image" style="background: linear-gradient(135deg,#0a0a1a 0%,#001a1a 50%,#002828 100%);">
+            <div class="slide__deco">◈</div>
+          </div>
+        </div>
+
+      </div>
+
+      <button class="carousel__btn carousel__btn--prev" id="prevBtn">&#8592;</button>
+      <button class="carousel__btn carousel__btn--next" id="nextBtn">&#8594;</button>
+      <div class="carousel__dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- ══════════ LIBROS ══════════ -->
+  <section class="books-section" id="catalogo">
+    <div class="section-header">
+      <span class="section-label">Biblioteca</span>
+      <h2 class="section-title">Lecturas recomendadas</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="books-grid">
+
+      <article class="book-card">
+        <div class="book-cover" style="background:linear-gradient(160deg,#003a3a,#001414);">
+          <div class="book-spine"></div>
+          <div class="book-icon">I</div>
+        </div>
+        <div class="book-info">
+          <p class="book-genre">Clásico</p>
+          <h3 class="book-title">Cien años de soledad</h3>
+          <p class="book-author">Gabriel García Márquez</p>
+        </div>
+      </article>
+
+      <article class="book-card">
+        <div class="book-cover" style="background:linear-gradient(160deg,#2a0040,#0e0018);">
+          <div class="book-spine"></div>
+          <div class="book-icon">II</div>
+        </div>
+        <div class="book-info">
+          <p class="book-genre">Filosofía</p>
+          <h3 class="book-title">El extranjero</h3>
+          <p class="book-author">Albert Camus</p>
+        </div>
+      </article>
+
+      <article class="book-card">
+        <div class="book-cover" style="background:linear-gradient(160deg,#003838,#001010);">
+          <div class="book-spine"></div>
+          <div class="book-icon">III</div>
+        </div>
+        <div class="book-info">
+          <p class="book-genre">Distopía</p>
+          <h3 class="book-title">1984</h3>
+          <p class="book-author">George Orwell</p>
+        </div>
+      </article>
+
+      <article class="book-card">
+        <div class="book-cover" style="background:linear-gradient(160deg,#350050,#140020);">
+          <div class="book-spine"></div>
+          <div class="book-icon">IV</div>
+        </div>
+        <div class="book-info">
+          <p class="book-genre">Novela</p>
+          <h3 class="book-title">Don Quijote</h3>
+          <p class="book-author">Miguel de Cervantes</p>
+        </div>
+      </article>
+
+      <article class="book-card">
+        <div class="book-cover" style="background:linear-gradient(160deg,#004040,#001818);">
+          <div class="book-spine"></div>
+          <div class="book-icon">V</div>
+        </div>
+        <div class="book-info">
+          <p class="book-genre">Poesía</p>
+          <h3 class="book-title">Veinte poemas de amor</h3>
+          <p class="book-author">Pablo Neruda</p>
+        </div>
+      </article>
+
+      <article class="book-card">
+        <div class="book-cover" style="background:linear-gradient(160deg,#3a0050,#160020);">
+          <div class="book-spine"></div>
+          <div class="book-icon">VI</div>
+        </div>
+        <div class="book-info">
+          <p class="book-genre">Ensayo</p>
+          <h3 class="book-title">El laberinto de la soledad</h3>
+          <p class="book-author">Octavio Paz</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer id="contacto">
+    <p>© 2025 Omniverse · Todos los derechos reservados</p>
+  </footer>
+
+  <!-- ══════════ IMAGEN FLOTANTE — esquina inferior izquierda ══════════ -->
+  <!-- Reemplaza el src con tu imagen PNG (con fondo transparente) -->
+  <div class="corner-image" id="cornerImage">
+    <img src="renders/Yui_cartel.png" alt="Omniverse"/>
+    <button class="corner-close" id="cornerClose" title="Cerrar">✕</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
